@@ -2,6 +2,7 @@
 
 Alles Erledigte aus `handoff.md` wandert hierher (neueste oben). Dazu: Lobby-Leaderboard zeigt die eigene beste Runde als Geist „Name · PB" (Builds 9.18–9.20).
 
+- Build 15.0: Neuer Platz **Eisenhower Golf Club, Silver** (US Air Force Academy, Colorado Springs; Heimplatz von TYWO), für alle spielbar mit „im Bau“-Hinweis, Blue tees, 6519 yd, Par 72. OSM (Löcher, Grüns, Fairways, Bunker, Abschläge, Teiche) + USGS 3DEP LiDAR `CO_Eastern_ElPaso_2018` (Gelände, Bäume). Eigene Identität (Flag `foot`): Ponderosa-Kiefern mit zimtroter Rinde, Douglasie/Wacholder, Gambel-Eichen teils herbstlich, gelbbraunes Präriegras, Rabbitbrush/Astern, Granitsand, Rampart Range und Pikes Peak am Horizont, Wetter September (Gewitter am Nachmittag), Elstern/Truthühner/Diademhäher, Musik „Rampart Air“ (6/8, G-Mixolydisch, neue Mandoline), Elster-Ruf und Überflug vom Academy-Flugplatz. Daily-Rotation ab 27.12.2026 mit 14 Plätzen.
 - Build 14.10: „im Bau“-Hinweis bei TPC Sawgrass aus (`PBN_SHOW.sawgrass: false`); er geht an den nächsten neuen Platz.
 - Build 14.9: Daily-Rotation ab 14.12.2026 mit allen 13 Plätzen ausser The Isles: Fields Ranch East und TPC Sawgrass neu (zuerst), dann wie bisher (`DAILY_COURSES13`/`DAILY_D13` = 20801 in `index.html`, gleich in `leaderboard.yml` und `daily-overall.js`; frühere Tage unverändert).
 - Build 14.8: Daily-Live-Board: Geräte eines verbundenen Kontos zeigen den Kontonamen aus `merges.json` statt des Namens in ihrer gespeicherten Live-Nachricht (MQTT, retained), z. B. TYWO statt „TyWO2“ von vor dem Merge (`dlAll`).
