@@ -6,6 +6,15 @@ MODELL: claude-sonnet-5-5
 STATUS: OPEN
 PUSH: ja
 
+# SentryWorld, Stevens Point (WI), seit Build 16.0 für alle spielbar, „im Bau“-Hinweis an
+- Pipeline `tools/course-pipeline/sentryworld/` (Kopie von Eisenhower, Reihenfolge im README). OSM vollständig (inkl. Blumenbeete `landuse=flowerbed` am 16.), LiDAR 3DEP `USGS_LPC_WI_Portage_2016`. Zwischendaten (npy, Luftbilder, OSM) sind nicht im Repo: Pipeline neu laufen lassen.
+- Scorecard GolfPass Black/Blue/White (7102/6543/5961 yd, Summen stimmen; die Tee-Tabelle dort nennt 7145 yd für Black, eine andere Kartenversion). Gespielt 6536 m gegen 6494 m Karte.
+- Abschläge verlängert: 16 um 23 m, 7 um 9 m, 11 und 14 um 4 m. Auf den Luftbildern prüfen (`tcrop.py`), ggf. `TEE_BOX`. Loch 13: Black und Blue gleich lang (419 yd), so auf der Karte.
+- Farben (`SW_OFF`) aus dem Esri-Luftbild abgeleitet, nicht aus Fotos: Abgleich mit Club-/Spielerfotos offen (Guide Schritt 9). Fahnenfarbe nicht angepasst (Standard rot), unbestätigt.
+- Bäume: 60 % Nadelbäume (Rot-/Weymouthskiefer), aus Kronenform geschätzt; mit Fotos prüfen. Blumenbeet am 16.: ca. 1500 Pflanzen in vier Farbgruppen, Lage aus OSM.
+- Noch nicht gemacht (Guide Schritte 2–7): Grüns von Hand nachzeichnen, Bunker-Review, Baum-Tweaks pro Abschlag, Mähmuster, Drohnenansicht.
+- Daily-Rotation ab 10.01.2027 (zuerst), gleich in `index.html`, `leaderboard.yml`, `daily-overall.js`.
+
 # Eisenhower Golf Club, Silver (CO), seit Build 15.0 für alle spielbar, „im Bau“-Hinweis an
 - Heimplatz von TYWO. Pipeline `tools/course-pipeline/eisenhower/` (Kopie von Sawgrass): OSM vollständig (Blue und Silver teilen sich den Umriss, `parse.py` behält die Löcher „Silver N“, `prep.py` nur Features, die näher an Silver- als an Blue-Linien liegen), LiDAR 3DEP `CO_Eastern_ElPaso_2018`. Reihenfolge: OSM bbox `-104.882,38.997,-104.842,39.010` → `r.osm`, `LAT0=39.0031 LON0=-104.8698 CNAME=Eisenhower python3 parse.py`, `python3 ept.py 13 && python3 chm.py && python3 gnd.py && python3 mkgrids.py`, `python3 gme.py -1000 -600 1000 600 19 0.5 course_esri.jpg`, `python3 prep.py`, `python3 build.py`.
 - Scorecard: GolfLink Blue/White/Red (6519/6017/5479 yd, Summen stimmen), Handicap von GolfPass (deren Yardages weichen ab). Gespielt 5970 m gegen 5961 m Karte.
