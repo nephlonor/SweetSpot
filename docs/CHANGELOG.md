@@ -2,6 +2,7 @@
 
 Alles Erledigte aus `handoff.md` wandert hierher (neueste oben). Dazu: Lobby-Leaderboard zeigt die eigene beste Runde als Geist „Name · PB" (Builds 9.18–9.20).
 
+- Build 14.10: „im Bau“-Hinweis bei TPC Sawgrass aus (`PBN_SHOW.sawgrass: false`); er geht an den nächsten neuen Platz.
 - Build 14.9: Daily-Rotation ab 14.12.2026 mit allen 13 Plätzen ausser The Isles: Fields Ranch East und TPC Sawgrass neu (zuerst), dann wie bisher (`DAILY_COURSES13`/`DAILY_D13` = 20801 in `index.html`, gleich in `leaderboard.yml` und `daily-overall.js`; frühere Tage unverändert).
 - Build 14.8: Daily-Live-Board: Geräte eines verbundenen Kontos zeigen den Kontonamen aus `merges.json` statt des Namens in ihrer gespeicherten Live-Nachricht (MQTT, retained), z. B. TYWO statt „TyWO2“ von vor dem Merge (`dlAll`).
 - Build 14.7: TYWO: alter Name „TyWO2“ in `homecourses.json` (Gerät `f5479c4a`) auf „TYWO“ geändert.
