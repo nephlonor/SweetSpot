@@ -8,6 +8,7 @@ PUSH: ja
 
 # Nächster neuer Platz
 - Kandidat: **Hidden Valley (Pennsylvania)**, Heimplatz von ULRICH (aktivster Spieler ohne gebauten Heimplatz, ~160 Runden). Welcher Hidden-Valley-Platz genau, ist offen (beim User/ULRICH bestätigen). Danach: TYWO, Eisenhower Silver (CO).
+- Der neue Platz bekommt den „im Bau“-Hinweis (`PBN_SHOW.<key>: true`).
 
 # Ziel
 Westminster National (MD) und Landmand (NE) fertigbauen. Beide sind für alle spielbar (seit Build 11.0), der „im Bau“-Hinweis ist seit Build 11.9 aus, seit 08.11.2026 in der Daily-Rotation.
@@ -18,11 +19,11 @@ Westminster National (MD) und Landmand (NE) fertigbauen. Beide sind für alle sp
 - **Westminster-Abschläge:** 6, 11, 13, 14 und 15 wurden auf Kartenlänge nach hinten verlängert (14/15 um 57–59 m); 6, 11, 13 und 15 stehen dadurch im Wald (Schneise, Sicht frei). Die echten Abschläge auf den Luftbildern prüfen (`tcrop2.py`) und wie Loch 7 per `TEE_BOX` setzen.
 - Noch nicht gemacht (Guide Schritte 2–7): Grüns von Hand nachzeichnen, Bunker-Review, Baum-Tweaks pro Abschlag, Mähmuster, Drohnenansicht, Kartentest (`mapt.js`), Klangpegel (`snd.js`).
 
-# TPC Sawgrass (FL), seit Build 14.0 für alle spielbar, „im Bau“-Hinweis an
+# TPC Sawgrass (FL), seit Build 14.0 für alle spielbar, „im Bau“-Hinweis seit 14.10 aus
 - Pipeline `tools/course-pipeline/sawgrass/` (Reihenfolge im README). OSM vollständig, LiDAR 3DEP St Johns 2018. Tribünen von `build.py` automatisch gesetzt (nicht die echten Turnier-Standorte), Publikum-Jubel in `crowdReact`/`crowdBuf`.
 - Auf echten Geräten prüfen: Lautstärke der Publikums-Aufnahmen (14.2) gegen Musik/Schlag, Bildrate an 16–18 (bis ~2500 Fans je Loch), Erzeugung der Klangpuffer (~0,8 s in Headless, wird 2,5 s nach Lochaufbau vorab gerechnet).
 - Noch nicht gemacht (Guide Schritte 2–7, 9): Grüns von Hand nachzeichnen, Bunker-Review, Abschläge auf den Luftbildern prüfen (2, 6, 9, 12 um 15–23 m verlängert), Baum-Tweaks pro Abschlag, Mähmuster, Drohnenansicht, Farbvergleich mit Fotos, Fahnenfarbe (rot mit weißer Zahl, unbestätigt).
-- Wenn fertig: `PBN_SHOW.sawgrass` auf `false`. Seit 14.12.2026 in der Daily-Rotation.
+- Seit 14.12.2026 in der Daily-Rotation.
 
 # Fields Ranch East (TX), seit Build 13.0 für alle spielbar, „im Bau“-Hinweis seit 14.0 aus
 - Pipeline `tools/course-pipeline/fieldsranch/` (Reihenfolge im README). Kein LiDAR vom gebauten Platz: Gelände Esri World Elevation (vor dem Bau), Bäume aus dem Esri-Luftbild (`chm_img.py`, Wohnsiedlung `RESIDENTIAL` ausgenommen). Wenn TxGIO/3DEP neueres LiDAR veröffentlicht (Kachel 3396501c2), Gelände und Bäume daraus neu bauen; dann fehlen auch die Grün- und Bunkerkonturen nicht mehr.
