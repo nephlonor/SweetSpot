@@ -6,6 +6,9 @@ MODELL: claude-sonnet-5-5
 STATUS: OPEN
 PUSH: ja
 
+# Nächster neuer Platz
+- Kandidat: **Hidden Valley (Pennsylvania)**, Heimplatz von ULRICH (aktivster Spieler ohne gebauten Heimplatz, ~160 Runden). Welcher Hidden-Valley-Platz genau, ist offen (beim User/ULRICH bestätigen). Danach: TYWO, Eisenhower Silver (CO).
+
 # Ziel
 Westminster National (MD) und Landmand (NE) fertigbauen. Beide sind für alle spielbar (seit Build 11.0), der „im Bau“-Hinweis ist seit Build 11.9 aus, seit 08.11.2026 in der Daily-Rotation.
 
@@ -19,7 +22,7 @@ Westminster National (MD) und Landmand (NE) fertigbauen. Beide sind für alle sp
 - Pipeline `tools/course-pipeline/sawgrass/` (Reihenfolge im README). OSM vollständig, LiDAR 3DEP St Johns 2018. Tribünen von `build.py` automatisch gesetzt (nicht die echten Turnier-Standorte), Publikum-Jubel in `crowdReact`/`crowdBuf`.
 - Auf echten Geräten prüfen: Lautstärke der Publikums-Aufnahmen (14.2) gegen Musik/Schlag, Bildrate an 16–18 (bis ~2500 Fans je Loch), Erzeugung der Klangpuffer (~0,8 s in Headless, wird 2,5 s nach Lochaufbau vorab gerechnet).
 - Noch nicht gemacht (Guide Schritte 2–7, 9): Grüns von Hand nachzeichnen, Bunker-Review, Abschläge auf den Luftbildern prüfen (2, 6, 9, 12 um 15–23 m verlängert), Baum-Tweaks pro Abschlag, Mähmuster, Drohnenansicht, Farbvergleich mit Fotos, Fahnenfarbe (rot mit weißer Zahl, unbestätigt).
-- Wenn fertig: `PBN_SHOW.sawgrass` auf `false`, Daily-Rotation ab einem künftigen Datum erweitern.
+- Wenn fertig: `PBN_SHOW.sawgrass` auf `false`. Seit 14.12.2026 in der Daily-Rotation.
 
 # Fields Ranch East (TX), seit Build 13.0 für alle spielbar, „im Bau“-Hinweis seit 14.0 aus
 - Pipeline `tools/course-pipeline/fieldsranch/` (Reihenfolge im README). Kein LiDAR vom gebauten Platz: Gelände Esri World Elevation (vor dem Bau), Bäume aus dem Esri-Luftbild (`chm_img.py`, Wohnsiedlung `RESIDENTIAL` ausgenommen). Wenn TxGIO/3DEP neueres LiDAR veröffentlicht (Kachel 3396501c2), Gelände und Bäume daraus neu bauen; dann fehlen auch die Grün- und Bunkerkonturen nicht mehr.
@@ -28,7 +31,7 @@ Westminster National (MD) und Landmand (NE) fertigbauen. Beide sind für alle sp
 - Erledigt in 13.2: Abschläge geprüft (11 von Hand, `TEE_BOX`), Grüns geprüft, 5 Sandflächen ergänzt (`SAND_HAND`), Bäume gesäubert, Farben/Fahne/Mähmuster nach Spielerfotos.
 - Längen: 18 spielt 524 m statt 509 m (OSM-Abschlag hinten), 11 nur 334 m statt 358 m (die I-Box liegt nicht weiter hinten; die Kartenlänge gilt wohl für eine Box, die OSM nicht kennt).
 - Offen: Baumdichte am Panther Creek grob (aus dem Foto geschätzt, Höhen synthetisch). Grüne Konturen fehlen im Gelände (Vorbau-Relief). Drohnenansicht nicht geprüft.
-- Daily-Rotation ab einem künftigen Datum erweitern, wenn gewünscht.
+- Seit 14.12.2026 in der Daily-Rotation.
 
 # Ledgeview (WI), seit Build 12.0 für alle spielbar
 - Pipeline `tools/course-pipeline/ledgeview/` (Kopie von Westminster; OSM vollständig, LiDAR `WI_Brown_2_2020` EPT). Daten neu: Skripte in einen Arbeitsordner kopieren, dort `python3 ept.py 13 && python3 chm.py && python3 gnd.py && python3 mkgrids.py`, Luftbild `python3 gme.py -560 -460 560 500 19 0.5 course_esri.jpg`, OSM-Extrakt (`api.openstreetmap.org/api/0.6/map?bbox=-88.004,44.420,-87.982,44.434` → `r.osm`), `LAT0=44.4272 LON0=-87.9936 CNAME=Ledgeview python3 parse.py`, `python3 prep.py`, `python3 build.py`.
