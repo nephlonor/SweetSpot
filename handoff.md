@@ -10,6 +10,8 @@ PUSH: ja
 - Pipeline `tools/course-pipeline/sentryworld/` (Kopie von Eisenhower, Reihenfolge im README). OSM vollständig (inkl. Blumenbeete `landuse=flowerbed` am 16.), LiDAR 3DEP `USGS_LPC_WI_Portage_2016`. Zwischendaten (npy, Luftbilder, OSM) sind nicht im Repo: Pipeline neu laufen lassen.
 - Scorecard GolfPass Black/Blue/White (7102/6543/5961 yd, Summen stimmen; die Tee-Tabelle dort nennt 7145 yd für Black, eine andere Kartenversion). Gespielt 6536 m gegen 6494 m Karte.
 - Abschläge verlängert: 16 um 23 m, 7 um 9 m, 11 und 14 um 4 m. Auf den Luftbildern prüfen (`tcrop.py`), ggf. `TEE_BOX`. Loch 13: Black und Blue gleich lang (419 yd), so auf der Karte.
+- Abschlag 1 von Hand gesetzt (16.1, `TEE_BOX`; die Suche nach Kartenlänge hatte den vorderen Abschlag von 17 genommen). Übrige Löcher auf Fremd-Abschläge geprüft: 8 (47 m hinter OSM, eigene Box im Wald), 6 und 12 (eigene Boxen) ok.
+- Wassergraben an 9 (OSM `waterway=ditch`) seit 16.1 mit `creek: true`: 0,6–1 m tief, Penalty Area. Grabenbreite 4 m (Guide-Bachbreite), echt schmaler; falls zu breit: `buffer_line(cur, 4.0)` in `build.py`.
 - Farben (`SW_OFF`) aus dem Esri-Luftbild abgeleitet, nicht aus Fotos: Abgleich mit Club-/Spielerfotos offen (Guide Schritt 9). Fahnenfarbe nicht angepasst (Standard rot), unbestätigt.
 - Bäume: 60 % Nadelbäume (Rot-/Weymouthskiefer), aus Kronenform geschätzt; mit Fotos prüfen. Blumenbeet am 16.: ca. 1500 Pflanzen in vier Farbgruppen, Lage aus OSM.
 - Noch nicht gemacht (Guide Schritte 2–7): Grüns von Hand nachzeichnen, Bunker-Review, Baum-Tweaks pro Abschlag, Mähmuster, Drohnenansicht.
