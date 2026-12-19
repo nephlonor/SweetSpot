@@ -22,6 +22,7 @@ PUSH: ja
 - Scorecard: GolfLink Blue/White/Red (6519/6017/5479 yd, Summen stimmen), Handicap von GolfPass (deren Yardages weichen ab). Gespielt 5970 m gegen 5961 m Karte.
 - Abschläge verlängert: 16 um 53 m (OSM-Linie 287 m, Karte 342 m; steht dadurch im Wald, Schneise frei), 5 um 36 m, 1 um 29 m, 14 um 27 m, 17 um 26 m. Auf den Luftbildern prüfen (`tcrop2.py`), ggf. `TEE_BOX`.
 - Farben (`FOOT_OFF`) nur aus dem Esri-Luftbild abgeleitet, nicht aus Fotos: Farbabgleich mit Spielerfotos/Club-Fotos offen (Guide Schritt 9). Das native Gras (DEEP) wirkt in den Renderings fast wie Erde, evtl. heller/grüner.
+- Abschlag 1 seit 16.2 von Hand auf der erhöhten OSM-Box (TYWO: eben, Gefälle direkt davor), 29 m kürzer als die Karte.
 - Fahne Air-Force-Blau mit weisser Zahl: unbestätigt (TYWO fragen). Rampart Range/Pikes Peak am Horizont im Westen.
 - Noch nicht gemacht (Guide Schritte 2–7): Grüns von Hand nachzeichnen, Bunker-Review, Baum-Tweaks pro Abschlag, Mähmuster, Drohnenansicht.
 - Daily-Rotation ab 27.12.2026 (zuerst).
@@ -29,6 +30,9 @@ PUSH: ja
 # Nächster neuer Platz
 - Kandidat: **Hidden Valley (Pennsylvania)**, Heimplatz von ULRICH. Welcher Hidden-Valley-Platz genau, ist offen (beim User/ULRICH bestätigen).
 - Der neue Platz bekommt den „im Bau“-Hinweis (`PBN_SHOW.<key>: true`).
+
+# Four Mile Ranch
+- Seit 16.2: Gebäude vor Abschlag 7 und 16 entfernt (TYWO), jeder Ball in der Wüste neben dem Gras wird gesucht (`lostDeep`). Gebäude 23 m seitlich vom Abschlag 13 ist noch drin: auf dem Luftbild prüfen, ob es echt ist.
 
 # Ziel
 Westminster National (MD) und Landmand (NE) fertigbauen. Beide sind für alle spielbar (seit Build 11.0), der „im Bau“-Hinweis ist seit Build 11.9 aus, seit 08.11.2026 in der Daily-Rotation.
