@@ -163,6 +163,8 @@ BLD = [b for b in FT['buildings'] if len(b) > 3 and inside_box(b, -40)]
 _lb = [b for b in json.load(open('bld_lidar.json')) if inside_box(b, -40)]
 _ob = raster(BLD, 1)
 BLD += [b for b in _lb if not _ob[int(sum(q[1] for q in b)/4-MN0), int(sum(q[0] for q in b)/4-ME0)]]
+NOBLD = [(584.4, -377.3), (-784.9, 461.3)]  # canopy blobs in front of the 7th and 16th tees, no structure there (player report)
+BLD = [b for b in BLD if all(math.hypot(sum(q[0] for q in b)/len(b)-e, sum(q[1] for q in b)/len(b)-n) > 6 for e, n in NOBLD)]
 bm = raster(BLD, 3)
 MH = np.where(bm, 0, np.clip(MH, 0, 30)); MH[SEAM | ROCKM] = 0
 def _vn(wl, seed):
